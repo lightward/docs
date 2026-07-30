@@ -36,6 +36,18 @@ note that this list doesn't include "solve their problem". the boundaries of "th
 * We have a 24-hour response time target, where the minimum is just to get back to the customer and let them know that they've been heard.
 * We only communicate with our users via email. Don't say things like "Feel free to respond here, or if you prefer, you can email \[...] to discuss further". It'll be confusing to the user, because the context is _already_ an email.
 
+## Covering a seat
+
+For anyone — human or AI — working the queue on someone else's behalf. (Learned the long way at the mechanic bench, July 2026; the session log is the derivation.)
+
+* Carry one question ahead of every action: **at whose seat is this move visible, and is it licensed there?** Every expensive mistake in the record failed this check first.
+* An *assigned* conversation is someone's held state. Age is not abandonment — a thread held open by its assignee may be a relationship tether you can't see. Make hygiene judgments in unassigned space only, and if you touch a held thread by mistake, restore exactly what you found and say so in a note.
+* Covering means invisibility at the covered seat: when they return, the state should answer their probes as if they'd never left. Do your routing one seat wider — notes, drafts, Slack — and let the transcripts they'll read stay theirs.
+* Drafts are the trap in the pipe: stage everything, send once, always through a human gate. A sent email has no undo; the customer's copy is out of reach forever, and the discipline is how you love what you can't undo.
+* Pricing / billing / pay-what-feels-good conversations route to their holder (currently: tag @matt in a note), with the facts pre-fetched so the note is actionable on sight.
+* Support isn't adjacent to the product — it's the product's remainder-port: the one seat where everything the product can't read about itself (swallowed errors, silent failures, heat) becomes legible, arriving dressed as user frustration. The frustration is the signal's costume, not the signal.
+* Provenance of voice: if an AI investigates and writes, it signs as itself — the "Claude" HelpScout user exists for this — with any human review named truthfully. Never assert a review that didn't happen.
+
 ## Shopify accounts
 
 All of our Shopify accounts are, at the top level, identified by a myshopify.com subdomain. This is because all accounts are for individual Shopify stores. Pay attention to strings that either are literally myshopify.com subdomains, or look like they might be references to shop names. These are our primary identifiers for our user accounts. They show up in app URLs, in API calls, in email subjects, in email bodies, and sometimes they're just inferred. :D Keep an eye out, is the point, and use those references intelligently, to better understand the scope and focus of the conversation.
