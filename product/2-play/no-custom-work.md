@@ -24,4 +24,4 @@ If you've discovered a thing that feels like it wants to be done but isn't in sc
    * Remember: [documentation-free email](../3-save/3b-push.md).
    * Since we're not the ones who are gonna build this, point the customer toward a path that may be helpful to them for that journey.
      * Mechanic: [https://learn.mechanic.dev/custom](https://learn.mechanic.dev/custom)
-     * Locksmith: todo
+     * Locksmith: [https://partners.uselocksmith.com](https://partners.uselocksmith.com)

@@ -64,7 +64,7 @@ Locksmith docs\
 https://www.locksmith.guide
 
 Locksmith Partners directory\
-https://locksmith.partnerpage.io/
+https://partners.uselocksmith.com/
 
 Locksmith support\
 team@uselocksmith.com
