@@ -75,7 +75,7 @@ https://status.mechanic.dev/
 Mechanic changelog\
 https://mechanic.dev/changelog/
 
-Mechanic [feature requests](mailto:team@usemechanic.com?subject=Mechanic%20feature%20request) and [task library suggestions](mailto:team@usemechanic.com?subject=Mechanic%20task%20request) go to the Mechanic support inbox. If someone has already written in, keep the details in that conversation.
+Mechanic [feature requests](https://mechanic.dev/feedback/?type=feature-request) and [task library suggestions](https://mechanic.dev/feedback/?type=task-request) reach the Mechanic inbox through the feedback form. If someone has already written in, keep the details in that conversation.
 
 Mechanic community Slack workspace\
 https://slack.mechanic.dev/
