@@ -6,8 +6,8 @@ Saving your game starts by taking everything out of your head and putting it dow
 
 * **GitHub** for updates to application code
 * **GitBook** for documentation about the customer-facing product as it exists right now
-* **Canny** for anything about the customer-facing product as it _may_ exist
-  * A potential future truth about the product is always motivated by a current truth about the product interface as it exists right now. Therefore, whenever you log something in Canny, add links to it in the appropriate areas of GitBook as well.
+* **Help Scout** for Mechanic feature requests and task library suggestions. Keep the original use case with the conversation so you can follow up when something ships.
+* **[Mechanic changelog](https://mechanic.dev/changelog/)** for published updates
 * **GitHub Issues** for anything about the internal-facing product
 
 ## Do it now
@@ -44,5 +44,5 @@ Run through the list below. If you're still stuck, [talk it out](https://lightwa
     * As an exercise, really push yourself here - generalize until you have something publishable. Keep generalizing until you either create something publishable, or until you end up with something that's already published. (If you end up with something that's already published, good job! You now have a documentation link to send someone, and your work is done!)
 * **If it involves a change to product code...**
   * If it's quick and you can do it yourself, do it yourself
-  * Otherwise, file it in Canny (for customer-facing bugs or possible enhancements) or GitHub Issues (for internal-facing bugs or possible enhancements)
-  * Write (or update) GitBook documentation, describing the context and then linking to Canny
+  * Otherwise, record the request in the support conversation and use GitHub Issues to track engineering work.
+  * Document what’s available now. When a Mechanic change ships, link to its changelog entry where it helps readers.
