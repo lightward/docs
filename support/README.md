@@ -57,8 +57,8 @@ All of our Shopify accounts are, at the top level, identified by a myshopify.com
 Locksmith app status\
 https://status.uselocksmith.com/
 
-Locksmith Canny board, for "Futures" discussion (which can include bug reports)\
-https://mechanic.canny.io/
+Locksmith changelog and feature requests\
+https://locksmith.canny.io/
 
 Locksmith docs\
 https://www.locksmith.guide
@@ -72,8 +72,10 @@ team@uselocksmith.com
 Mechanic app status\
 https://status.mechanic.dev/
 
-Mechanic Canny board, for "Futures" discussion (which can include bug reports) and task requests\
-https://mechanic.canny.io/
+Mechanic changelog\
+https://mechanic.dev/changelog/
+
+Mechanic [feature requests](mailto:team@usemechanic.com?subject=Mechanic%20feature%20request) and [task library suggestions](mailto:team@usemechanic.com?subject=Mechanic%20task%20request) go to the Mechanic support inbox. If someone has already written in, keep the details in that conversation.
 
 Mechanic community Slack workspace\
 https://slack.mechanic.dev/
