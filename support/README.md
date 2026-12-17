@@ -57,6 +57,9 @@ All of our Shopify accounts are, at the top level, identified by a myshopify.com
 Locksmith app status\
 https://status.uselocksmith.com/
 
+Locksmith changelog and feature requests\
+https://locksmith.canny.io/
+
 Locksmith docs\
 https://www.locksmith.guide
 
