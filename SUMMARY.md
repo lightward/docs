@@ -10,6 +10,7 @@
     * [When to stop](product/2-play/when-to-stop.md)
     * [The customer's health is not your job](product/2-play/the-customers-health-is-not-your-job.md)
     * [Don't sign up for custom work](product/2-play/no-custom-work.md)
+    * [Correcting with, not at](product/2-play/correcting-with-not-at.md)
   * [3. Save your game](product/3-save/README.md)
     * [3a. Record what's new](product/3-save/3a-record.md)
     * [3b. Push the update](product/3-save/3b-push.md)
